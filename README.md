@@ -1,5 +1,8 @@
 # Minecraft Web (MineKhan)
 
+> Это браузерная адаптация на основе MineKhan. Точка входа — [`index.html`](index.html), подробности разделения кода — в [`MODULARIZE.md`](MODULARIZE.md).
+
+
 Клон Minecraft на чистом JavaScript с WebGL рендерингом, работающий в браузере.
 
 ## 🚀 Демо
